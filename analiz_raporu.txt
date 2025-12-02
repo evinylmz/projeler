@@ -1,0 +1,43 @@
+============================================================
+E-TİCARET SATIŞ ANALİZ RAPORU
+============================================================
+Rapor Tarihi: 2025-12-02 21:40:36
+
+1. VERİ ÖZETİ
+----------------------------------------
+Sepet Kayıt Sayısı: 15,000
+Müşteri Sayısı: 20,000
+
+2. SATIŞ ANALİZİ
+----------------------------------------
+
+3. ÜRÜN ANALİZİ
+----------------------------------------
+Toplam Benzersiz Ürün: 13161
+
+En Çok Satan 10 Ürün:
+   1. 43524799: 32 adet
+   2. 31516269: 25 adet
+   3. 39833031: 24 adet
+   4. 46130148: 17 adet
+   5. 40276011: 12 adet
+   6. 3735903: 12 adet
+   7. 42033035: 11 adet
+   8. 39050110: 11 adet
+   9. 34913531: 10 adet
+  10. 35134963: 10 adet
+
+5. ÖNERİLER VE EYLEM PLANI
+----------------------------------------
+1. • 43524799 en çok satan üründür. Stok seviyesini artırın ve öne çıkarın.
+2. • 31516269 ikinci en çok satan üründür. Cross-selling için kullanın.
+
+ACİL EYLEM PLANI:
+  1. Hafta: En çok satan ürünlerin stok kontrolü
+  2. Hafta: Müşteri yoğun bölgelerde pazarlama kampanyası
+  3. Hafta: Fiyat optimizasyonu analizi
+  4. Hafta: Müşteri geri bildirimlerini topla
+
+============================================================
+RAPOR SONU
+============================================================
